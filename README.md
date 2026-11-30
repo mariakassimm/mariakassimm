@@ -1,12 +1,24 @@
-# Maria Kassimm
 
-### Software Engineer | Full-Stack Developer
+<h1 align="center">MARIA KASSIMM</h1>
+
+<p align="center">
+  <strong>Software Engineer | Full-Stack Developer</strong>
+</p>
+
+<p align="center">
+  Building thoughtful software through considered engineering, clean interfaces, and practical solutions.
+</p>
+
+---
+
+## About
 
 I build web applications with a focus on thoughtful engineering, clean interfaces, and practical functionality. My work spans frontend and backend development, from crafting responsive user experiences to developing server-side applications, integrating APIs, and working with databases.
 
-My approach to software development combines technical problem-solving with an appreciation for well-structured, maintainable code and intuitive user experiences. I enjoy turning ideas into functional applications and working across the different layers of a product.
+I believe great development goes beyond writing code. It means understanding project goals, paying attention to detail, and creating solutions that deliver a smooth user experience. I value clean, maintainable code, clear communication, and reliable delivery.
 
-### Technical Expertise
+
+## Technical Expertise
 
 **Languages**
 
@@ -28,7 +40,7 @@ MongoDB · MongoDB Atlas · Cloudinary
 
 Git · GitHub · VS Code · Postman · Vercel
 
-### Areas of Interest
+## Areas of Interest
 
 - Full-Stack Web Application Development
 - MERN Stack Development
@@ -36,9 +48,13 @@ Git · GitHub · VS Code · Postman · Vercel
 - Backend Systems & API Development
 - AI-Integrated Software Applications
 
-### Let's Connect
+---
 
-I'm always open to connecting with developers, exploring interesting engineering challenges, and discussing opportunities to build meaningful software.
+## Connect
+
+I'm open to connecting with developers, exploring interesting engineering challenges, and discussing opportunities to build meaningful software.
+
+**Email:** [mariakassim823@gmail.com](mailto:mariakassim823@gmail.com)
 
 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/maria-kassimm-30169743a)
 
@@ -46,4 +62,6 @@ I'm always open to connecting with developers, exploring interesting engineering
 
 ---
 
-*Building thoughtful software, one solution at a time.*
+<p align="center">
+  <sub>Building thoughtful software, one solution at a time.</sub>
+</p>
