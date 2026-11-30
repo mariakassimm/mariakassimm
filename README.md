@@ -18,27 +18,15 @@ I build web applications with a focus on thoughtful engineering, clean interface
 I believe great development goes beyond writing code. It means understanding project goals, paying attention to detail, and creating solutions that deliver a smooth user experience. I value clean, maintainable code, clear communication, and reliable delivery.
 
 
-## Technical Expertise
+## Technologies
 
-**Languages**
-
-JavaScript · TypeScript · Python · HTML5 · CSS3
-
-**Frontend Development**
-
-React.js · Next.js · Tailwind CSS · Framer Motion
-
-**Backend Development**
-
-Node.js · Express.js · FastAPI · REST APIs
-
-**Databases & Cloud Services**
-
-MongoDB · MongoDB Atlas · Cloudinary
-
-**Tools & Platforms**
-
-Git · GitHub · VS Code · Postman · Vercel
+| Category | Technologies |
+|:--|:--|
+| Languages | JavaScript, TypeScript, Python |
+| Frontend | React.js, Next.js, HTML5, CSS3, Tailwind CSS |
+| Backend | Node.js, Express.js, FastAPI, REST APIs |
+| Database & Storage | MongoDB, MongoDB Atlas, Cloudinary |
+| Tools | Git, GitHub, VS Code, Postman, Vercel |
 
 ## Areas of Interest
 
