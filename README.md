@@ -42,8 +42,6 @@ I believe great development goes beyond writing code. It means understanding pro
 
 I'm open to connecting with developers, exploring interesting engineering challenges, and discussing opportunities to build meaningful software.
 
-**Email:** [mariakassim823@gmail.com](mailto:mariakassim823@gmail.com)
-
 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/maria-kassimm-30169743a)
 
 **GitHub:** [github.com/mariakassimm](https://github.com/mariakassimm)
